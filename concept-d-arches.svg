@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Arched m with meridian line">
+  <path d="M52 206V122A38 38 0 0 1 128 122V206M128 122A38 38 0 0 1 204 122V206M128 206V52" fill="none" stroke="#0b0a09" stroke-width="9" stroke-linejoin="miter"/>
+  <circle cx="128" cy="34" r="8" fill="#d9a441"/>
+</svg>

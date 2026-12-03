@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Meridian">
+  <g fill="#0b0a09">
+    <rect x="46" y="64" width="14" height="140"/>
+    <rect x="196" y="64" width="14" height="140"/>
+    <rect x="36" y="60" width="34" height="4"/>
+    <rect x="186" y="60" width="34" height="4"/>
+    <rect x="36" y="204" width="34" height="4"/>
+    <rect x="186" y="204" width="34" height="4"/>
+    <rect x="126.5" y="40" width="3" height="112"/>
+  </g>
+  <path d="M60 64L128 198L196 64" fill="none" stroke="#0b0a09" stroke-width="6" stroke-miterlimit="4"/>
+  <circle cx="128" cy="30" r="7" fill="#d9a441"/>
+</svg>

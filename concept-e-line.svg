@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Dial ring split by the meridian line">
+  <circle cx="128" cy="136" r="84" fill="none" stroke="#0b0a09" stroke-width="8"/>
+  <path d="M128 136V40" stroke="#0b0a09" stroke-width="5" stroke-linecap="butt"/>
+  <circle cx="128" cy="136" r="9" fill="#0b0a09"/>
+  <circle cx="128" cy="22" r="8" fill="#d9a441"/>
+</svg>
