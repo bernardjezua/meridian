@@ -1,0 +1,25 @@
+:root { --bg:#0b0a09; --ink:#efe8da; --mute:#a39b8b; --gold:#d9a441; --gold-hi:#f6d57a;
+  --serif:'Fraunces Variable',Georgia,serif; --sans:'DM Sans Variable',system-ui,sans-serif; --pad:clamp(20px,5vw,72px); }
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--sans);overflow:hidden}
+/* CSS gradient = the no-JS / no-WebGL / reduced-motion-fallback look (same palette as the shader) */
+body{background:
+  radial-gradient(70vw 50vw at 75% 20%,rgba(217,164,65,.38),transparent 65%),
+  radial-gradient(60vw 45vw at 15% 85%,rgba(60,95,150,.30),transparent 65%),
+  radial-gradient(50vw 40vw at 55% 60%,rgba(120,60,90,.22),transparent 65%),var(--bg)}
+#hero-canvas{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
+.bar{position:fixed;top:0;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:20px var(--pad)}
+.brand{font:600 20px var(--serif);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.back{color:var(--mute);text-decoration:none;font-size:14px}
+.back:hover{color:var(--gold-hi)}
+.hero{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;justify-content:center;
+  padding:80px var(--pad);max-width:900px}
+.eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-hi);margin:0 0 20px}
+h1{font:400 clamp(48px,9vw,128px)/.98 var(--serif);margin:0 0 24px;letter-spacing:-.02em;
+  text-shadow:0 2px 30px rgba(11,10,9,.65)}
+h1 em{font-style:italic;color:var(--gold-hi)}
+.lede{max-width:46ch;font-size:clamp(16px,1.6vw,20px);color:var(--ink);opacity:.88;margin:0 0 32px;text-shadow:0 1px 18px rgba(11,10,9,.8)}
+.cta{align-self:flex-start;padding:14px 28px;border:1px solid var(--gold);border-radius:999px;color:var(--ink);
+  text-decoration:none;background:rgba(11,10,9,.45);backdrop-filter:blur(6px)}
+.cta:hover{background:var(--gold);color:var(--bg)}
+a:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
