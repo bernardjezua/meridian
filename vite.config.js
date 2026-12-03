@@ -9,8 +9,8 @@ export default defineConfig({
     target: 'es2020',
     chunkSizeWarningLimit: 900,
     rollupOptions: {
-      // Two pages: the configurator (index) and the separate shader hero route (hero.html)
-      input: { main: resolve(import.meta.dirname, 'index.html'), hero: resolve(import.meta.dirname, 'hero.html') },
+      // Two pages: the configurator (index) and the separate shader hero route (/hero/)
+      input: { main: resolve(import.meta.dirname, 'index.html'), hero: resolve(import.meta.dirname, 'hero/index.html') },
       output: {
         // Keep the landing-page shell tiny: React stays in the entry, while three.js
         // and react-three-fiber live in a chunk that only loads with the lazy canvas.

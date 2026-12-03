@@ -156,7 +156,7 @@ const SOFTBOXES = [
   { p: [-3, 3, 8], s: [5, 3], i: 2.2, c: '#ffffff' },
   { p: [0, 0, 7], s: [4, 4], i: 1.4, c: '#ffffff' },
 ]
-function Studio() {
+export function Studio() {
   const gl = useThree((s) => s.gl)
   const scene = useThree((s) => s.scene)
   useEffect(() => {

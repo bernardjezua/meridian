@@ -23,3 +23,26 @@ h1 em{font-style:italic;color:var(--gold-hi)}
   text-decoration:none;background:rgba(11,10,9,.45);backdrop-filter:blur(6px)}
 .cta:hover{background:var(--gold);color:var(--bg)}
 a:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+
+/* ---- shade picker ---- */
+:root { --accent: #f6d57a; }
+h1 em, .eyebrow { color: var(--accent); }
+.cta { border-color: var(--accent); }
+.cta:hover { background: var(--accent); }
+.shades{position:fixed;left:var(--pad);bottom:28px;z-index:2;display:flex;align-items:center;gap:16px}
+.shade-name{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);min-width:11ch}
+.swatches{display:flex;gap:12px}
+.swatch{width:30px;height:30px;border-radius:50%;border:1px solid rgba(239,232,218,.28);padding:0;cursor:pointer;
+  box-shadow:inset 0 0 0 3px rgba(11,10,9,.55);transition:transform .25s ease,border-color .25s ease}
+.swatch:hover{transform:scale(1.12)}
+.swatch[aria-pressed="true"]{border-color:var(--accent);transform:scale(1.18);box-shadow:inset 0 0 0 3px rgba(11,10,9,.55),0 0 0 3px rgba(11,10,9,.6),0 0 0 4px var(--accent)}
+@media (prefers-reduced-motion: reduce){.swatch{transition:none}}
+
+/* ---- 3D watch layer: above the shader (z0), below the text (z1) ---- */
+#watch-root{position:fixed;inset:0;z-index:1;pointer-events:none}
+.watch3d{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
+.watch3d.is-ready{opacity:1}
+.watch-poster{position:absolute;right:max(var(--pad),6vw);top:50%;transform:translateY(-50%);width:min(34vw,420px)}
+.watch-poster svg{width:100%;height:auto;display:block}
+@media (max-width:899px){.watch-poster{right:50%;top:auto;bottom:14vh;transform:translateX(50%);width:min(56vw,260px)}}
+.hero{pointer-events:none}.hero a{pointer-events:auto}
